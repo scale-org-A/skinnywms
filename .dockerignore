@@ -1,0 +1,16 @@
+.git*
+.dockerignore
+.env
+.s3env
+.travis.yml
+.vscode
+hooks*
+Makefile
+docker-compose.yml
+venv*
+testdata-metno
+testdata-metview
+build
+dist
+tmp
+
